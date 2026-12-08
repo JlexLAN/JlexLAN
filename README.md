@@ -12,6 +12,8 @@ Cyber security graduate (BSc Hons) based in Valencia, working towards SOC, IT su
 
 | Project | What it is |
 | --- | --- |
+| [MedCore-SOC-Lab](https://github.com/JlexLAN/MedCore-SOC-Lab) | Healthcare SOC lab on VMware: pfSense segmentation, Active Directory with Group Policy and a Wazuh SIEM with Sysmon and pfSense log forwarding. Ten custom detection rules, tested with Kali scans and probes. |
+| [Enterprise-Network-Security-Lab](https://github.com/JlexLAN/Enterprise-Network-Security-Lab) | Multi-site enterprise network in Cisco Packet Tracer: redundant HQ campus, branch office, ASA firewall with DMZ, controller-based wireless and an IPsec-protected GRE tunnel. |
 | [SafeConnect-Pi](https://github.com/JlexLAN/SafeConnect-Pi) | Local-first DNS filtering and monitoring for home networks, on a Raspberry Pi. dnsmasq, Python, SQLite and a Flask dashboard, with blocklists, SafeSearch enforcement and no cloud telemetry. |
 | [Python_Network_Tools](https://github.com/JlexLAN/Python_Network_Tools) | Python scripts for ping sweeps, threaded TCP/UDP port scans and recon logging, using only the standard library. |
 | [freecodecamp-sql-projects](https://github.com/JlexLAN/freecodecamp-sql-projects) | PostgreSQL database design and Bash scripting projects from freeCodeCamp. |
