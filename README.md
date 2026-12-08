@@ -13,6 +13,7 @@ Cyber security graduate (BSc Hons) based in Valencia, working towards SOC, IT su
 | Project | What it is |
 | --- | --- |
 | [MedCore-SOC-Lab](https://github.com/JlexLAN/MedCore-SOC-Lab) | Healthcare SOC lab on VMware: pfSense segmentation, Active Directory with Group Policy and a Wazuh SIEM with Sysmon and pfSense log forwarding. Ten custom detection rules, tested with Kali scans and probes. |
+| [Prosponda](https://github.com/JlexLAN/prosponda-case-study) | A WhatsApp AI assistant for clinics that answers enquiries and books, moves and cancels appointments in the clinic's calendar, with reminders, staff hand-off and HubSpot sync. Built with n8n, PostgreSQL and OpenAI. Case study only: the source is private. |
 | [Clara Recuerda](https://github.com/JlexLAN/clara-recuerda-case-study) | A WhatsApp reminder assistant in Spanish and English, with voice notes, repeats and shared reminders for couples. Built with n8n, PostgreSQL and OpenAI. Case study only: the source is private. |
 | [Enterprise-Network-Security-Lab](https://github.com/JlexLAN/Enterprise-Network-Security-Lab) | Multi-site enterprise network in Cisco Packet Tracer: redundant HQ campus, branch office, ASA firewall with DMZ, controller-based wireless and an IPsec-protected GRE tunnel. |
 | [SafeConnect-Pi](https://github.com/JlexLAN/SafeConnect-Pi) | Local-first DNS filtering and monitoring for home networks, on a Raspberry Pi. dnsmasq, Python, SQLite and a Flask dashboard, with blocklists, SafeSearch enforcement and no cloud telemetry. |
