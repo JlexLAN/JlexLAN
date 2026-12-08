@@ -1,6 +1,6 @@
 # Hi, I'm John 👋
 
-Cyber security graduate (BSc Hons) based in Valencia, working towards SOC, IT support roles, and any way to automate work through A-powered workflows. I like building things in home labs to understand how attacks are detected and how networks can be made safer.
+Cyber security graduate (BSc Hons) based in Valencia, working towards SOC, IT support roles, and any way to automate work through AI-powered workflows. I like building things in home labs to understand how attacks are detected and how networks can be made safer.
 
 ## What I work on
 
